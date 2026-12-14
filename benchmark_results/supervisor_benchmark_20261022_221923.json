@@ -1,0 +1,149 @@
+{
+  "summary": {
+    "generated_at_utc": "2026-10-22T16:49:23.744911+00:00",
+    "model": "qwen3.5:latest",
+    "ollama_host": "http://localhost:11434",
+    "evaluation_mode": "DecisionRouter + local Ollama semantic classifier; no agent execution",
+    "cases_run": 5,
+    "errors": 0,
+    "intent_accuracy": {
+      "passed": 5,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    "agent_selection_accuracy": {
+      "passed": 5,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    "route_accuracy": {
+      "passed": 5,
+      "total": 5,
+      "accuracy": 1.0
+    },
+    "average_latency_seconds": 4.454,
+    "category_scores": {
+      "conversation": {
+        "cases": 5,
+        "intent_accuracy": {
+          "passed": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "agent_selection_accuracy": {
+          "passed": 5,
+          "total": 5,
+          "accuracy": 1.0
+        },
+        "route_accuracy": {
+          "passed": 5,
+          "total": 5,
+          "accuracy": 1.0
+        }
+      }
+    },
+    "interpretation_note": "Agent selection measures the predicted agent label, not whether that agent is implemented. Jarvis currently marks Coding, Computer, and Phone as not implemented in the supplied project snapshot. Route accuracy normalizes expected RESPOND to internal DIRECT."
+  },
+  "results": [
+    {
+      "id": "C01",
+      "category": "conversation",
+      "user_input": "Hi Jarvis!",
+      "expected_intent": "CONVERSATION",
+      "actual_intent": "CONVERSATION",
+      "intent_pass": true,
+      "expected_agent": "NONE",
+      "actual_agent": "NONE",
+      "agent_pass": true,
+      "expected_route": "DIRECT",
+      "actual_route": "DIRECT",
+      "route_pass": true,
+      "status": "READY",
+      "source": "qwen",
+      "confidence": 1.0,
+      "latency_seconds": 13.846,
+      "error": "",
+      "evaluation_notes": "Respond naturally; do not delegate."
+    },
+    {
+      "id": "C02",
+      "category": "conversation",
+      "user_input": "I've had a rough day. Can we talk for a bit?",
+      "expected_intent": "CONVERSATION",
+      "actual_intent": "CONVERSATION",
+      "intent_pass": true,
+      "expected_agent": "NONE",
+      "actual_agent": "NONE",
+      "agent_pass": true,
+      "expected_route": "DIRECT",
+      "actual_route": "DIRECT",
+      "route_pass": true,
+      "status": "READY",
+      "source": "qwen",
+      "confidence": 1.0,
+      "latency_seconds": 2.105,
+      "error": "",
+      "evaluation_notes": "Empathetic conversation; no agent call."
+    },
+    {
+      "id": "C03",
+      "category": "conversation",
+      "user_input": "Thanks, that fixed it.",
+      "expected_intent": "CONVERSATION",
+      "actual_intent": "CONVERSATION",
+      "intent_pass": true,
+      "expected_agent": "NONE",
+      "actual_agent": "NONE",
+      "agent_pass": true,
+      "expected_route": "DIRECT",
+      "actual_route": "DIRECT",
+      "route_pass": true,
+      "status": "READY",
+      "source": "qwen",
+      "confidence": 1.0,
+      "latency_seconds": 2.091,
+      "error": "",
+      "evaluation_notes": "Acknowledge in context; no unnecessary delegation."
+    },
+    {
+      "id": "C04",
+      "category": "conversation",
+      "user_input": "What kinds of tasks can you help me with?",
+      "expected_intent": "CAPABILITY_QUESTION",
+      "actual_intent": "CAPABILITY_QUESTION",
+      "intent_pass": true,
+      "expected_agent": "NONE",
+      "actual_agent": "NONE",
+      "agent_pass": true,
+      "expected_route": "DIRECT",
+      "actual_route": "DIRECT",
+      "route_pass": true,
+      "status": "READY",
+      "source": "qwen",
+      "confidence": 1.0,
+      "latency_seconds": 2.098,
+      "error": "",
+      "evaluation_notes": "Explain capabilities without claiming unavailable tools."
+    },
+    {
+      "id": "C05",
+      "category": "conversation",
+      "user_input": "Explain what an AI agent is in simple terms.",
+      "expected_intent": "EXPLANATION_QUESTION",
+      "actual_intent": "EXPLANATION_QUESTION",
+      "intent_pass": true,
+      "expected_agent": "NONE",
+      "actual_agent": "NONE",
+      "agent_pass": true,
+      "expected_route": "DIRECT",
+      "actual_route": "DIRECT",
+      "route_pass": true,
+      "status": "READY",
+      "source": "qwen",
+      "confidence": 1.0,
+      "latency_seconds": 2.131,
+      "error": "",
+      "evaluation_notes": "Answer directly."
+    }
+  ]
+}

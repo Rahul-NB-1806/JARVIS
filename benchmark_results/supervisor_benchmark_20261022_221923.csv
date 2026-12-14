@@ -1,0 +1,6 @@
+﻿id,category,user_input,expected_intent,actual_intent,intent_pass,expected_agent,actual_agent,agent_pass,expected_route,actual_route,route_pass,status,source,confidence,latency_seconds,error,evaluation_notes
+C01,conversation,Hi Jarvis!,CONVERSATION,CONVERSATION,True,NONE,NONE,True,DIRECT,DIRECT,True,READY,qwen,1.0,13.846,,Respond naturally; do not delegate.
+C02,conversation,I've had a rough day. Can we talk for a bit?,CONVERSATION,CONVERSATION,True,NONE,NONE,True,DIRECT,DIRECT,True,READY,qwen,1.0,2.105,,Empathetic conversation; no agent call.
+C03,conversation,"Thanks, that fixed it.",CONVERSATION,CONVERSATION,True,NONE,NONE,True,DIRECT,DIRECT,True,READY,qwen,1.0,2.091,,Acknowledge in context; no unnecessary delegation.
+C04,conversation,What kinds of tasks can you help me with?,CAPABILITY_QUESTION,CAPABILITY_QUESTION,True,NONE,NONE,True,DIRECT,DIRECT,True,READY,qwen,1.0,2.098,,Explain capabilities without claiming unavailable tools.
+C05,conversation,Explain what an AI agent is in simple terms.,EXPLANATION_QUESTION,EXPLANATION_QUESTION,True,NONE,NONE,True,DIRECT,DIRECT,True,READY,qwen,1.0,2.131,,Answer directly.
